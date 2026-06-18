@@ -1,0 +1,17 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resultado</title>
+  </head>
+  <body>
+    <h1>Dados recebidos</h1>
+    <p>Produto: <span th:text="${produto}"></span></p>
+    <p>Preço: <span th:text="${preco}"></span></p>
+    <p>Quantidade: <span th:text="${quantidade}"></span></p>
+    <p>Total: <span th:text="${total}"></span></p>
+
+    <a href="/cadastro">Voltar</a>
+  </body>
+</html>
